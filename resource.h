@@ -1,0 +1,11 @@
+#define IDD_AUDIOPLAYER_DIALOG        102
+#define IDR_MAINFRAME                   128
+#define IDC_BTN_OPEN                    1000
+#define IDC_BTN_PLAY                    1001
+#define IDC_BTN_PAUSE                   1002
+#define IDC_SLIDER_PROGRESS             1003
+#define IDC_STATIC_TIME                 1004
+#define IDC_STATIC_WAVEFORM             1005
+#define IDC_STATIC_DURATION             1006
+#define IDS_ABOUTBOX                    103
+#define IDM_ABOUTBOX                    0x0010
