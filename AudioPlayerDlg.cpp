@@ -12,7 +12,7 @@
 CAudioPlayerDlg::CAudioPlayerDlg(CWnd* pParent)
 	: CDialogEx(CAudioPlayerDlg::IDD, pParent)
 {
-	m_hIcon = AfxGetApp()->LoadIcon(IDR_MAINFRAME);
+	m_hIcon = LoadIcon(NULL, IDI_APPLICATION);
 	m_wDeviceID = 0;
 	m_bOpened = false;
 	m_bPlaying = false;
