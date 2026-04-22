@@ -97,7 +97,7 @@ void CAudioPlayerDlg::OnBnClickedBtnOpen()
 {
 	CFileDialog dlg(TRUE, _T("mp3"), _T("*.mp3"), 
 		OFN_HIDEREADONLY | OFN_OVERWRITEPROMPT,
-		_T("MP3文件 (*.mp3)|*.mp3|所有文件 (*.*)|*.*||"), this);
+		_T("MP3 Files (*.mp3)|*.mp3|All Files (*.*)|*.*||"), this);
 
 	if (dlg.DoModal() == IDOK)
 	{
@@ -146,13 +146,13 @@ void CAudioPlayerDlg::OpenMP3File()
 		m_btnPlay.EnableWindow(TRUE);
 		m_btnPause.EnableWindow(FALSE);
 		UpdateTimeDisplay();
-		SetWindowText(_T("音频播放器 - ") + m_strFilePath);
+		SetWindowText(_T("Audio Player - ") + m_strFilePath);
 	}
 	else
 	{
 		TCHAR szErrorBuf[256];
 		mciGetErrorString(mciError, szErrorBuf, 256);
-		AfxMessageBox(_T("无法打开文件: ") + CString(szErrorBuf));
+		AfxMessageBox(_T("Cannot open file: ") + CString(szErrorBuf));
 		return;
 	}
 

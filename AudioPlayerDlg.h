@@ -1,4 +1,5 @@
 #pragma once
+#include "stdafx.h"
 #include "WaveformDrawer.h"
 #include "MP3Decoder.h"
 

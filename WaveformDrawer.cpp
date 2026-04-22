@@ -89,7 +89,7 @@ void CWaveformDrawer::Draw(CDC* pDC, CRect rect, int currentSample)
 		font.CreatePointFont(100, _T("MS Shell Dlg"));
 		CFont* pOldFont = pDC->SelectObject(&font);
 		
-		CString strText = _T("请打开一个MP3文件");
+		CString strText = _T("Please open an MP3 file");
 		CSize size = pDC->GetTextExtent(strText);
 		int x = (rect.Width() - size.cx) / 2;
 		int y = (rect.Height() - size.cy) / 2;
@@ -146,11 +146,11 @@ void CWaveformDrawer::DrawChannel(CDC* pDC, CRect rect, const std::vector<short>
 
 	CString strLabel;
 	if (totalChannels == 1)
-		strLabel = _T("单声道");
+		strLabel = _T("Mono");
 	else if (totalChannels == 2)
-		strLabel = (channelIndex == 0) ? _T("左声道") : _T("右声道");
+		strLabel = (channelIndex == 0) ? _T("Left") : _T("Right");
 	else
-		strLabel.Format(_T("声道 %d"), channelIndex + 1);
+		strLabel.Format(_T("Ch %d"), channelIndex + 1);
 
 	pDC->SetTextColor(RGB(80, 80, 80));
 	pDC->SetBkMode(TRANSPARENT);
@@ -191,7 +191,6 @@ void CWaveformDrawer::DrawChannel(CDC* pDC, CRect rect, const std::vector<short>
 			break;
 
 		int x = (int)(waveRect.left + i * xScale);
-		int nextX = (int)(waveRect.left + (i + 2) * xScale);
 
 		short minVal = downsampled[i];
 		short maxVal = downsampled[i + 1];

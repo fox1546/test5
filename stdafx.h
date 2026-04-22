@@ -11,6 +11,7 @@
 #include <afxdisp.h>
 #include <afxdtctl.h>
 #include <afxcmn.h>
+#include <afxdialogex.h>
 
 #include <mmsystem.h>
 #include <mmreg.h>
